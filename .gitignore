@@ -1,0 +1,15 @@
+bin/
+obj/
+*.exe
+*.user
+*.log
+*.req
+*.tmp
+*.bak
+*.lnk
+*.url
+*.txt
+*.ico
+!Luma.ico
+.vs/
+.vscode/
